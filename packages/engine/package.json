@@ -1,0 +1,31 @@
+{
+  "name": "@allmoneytools/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure financial calculation engine for AllMoneyTools. No UI code, no DOM, no I/O. Inputs in, result objects out.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "echo \"(no linter configured for engine yet; see Stage 3)\" && exit 0",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.0"
+  }
+}

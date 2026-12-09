@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens (PRD §4.2). Light mode is default; dark mode flips the
+  variables — so Stage 2 can add a theme toggle cheaply.
+*/
+:root {
+  --background: #fafaf8;
+  --surface: #ffffff;
+  --border: #e5e7eb;
+  --text-primary: #0b1220;
+  --text-secondary: #5b6472;
+  --brand: #12214a;
+  --positive: #0e9f6e;
+  --negative: #d64545;
+  --warning: #b7791f;
+}
+
+.dark {
+  --background: #0b0d12;
+  --surface: #12151c;
+  --border: #232833;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9aa3b2;
+  --brand: #8fa8ff;
+  --positive: #34d399;
+  --negative: #f87171;
+  --warning: #f6c453;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-brand: var(--brand);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --color-warning: var(--warning);
+}
+
+html {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+/* Tabular figures for aligned numbers in tables (PRD §4.3) */
+.tnum {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,25 @@
+{
+  "currency": "INR",
+  "locale": "en-IN",
+  "note": "Rates and rules that change live here, never hard-coded (PRD §6 accuracy rule). Each entry carries a source and a last-reviewed date. Verify before launch.",
+  "items": {
+    "ppf": {
+      "rate_percent": 7.1,
+      "limit_yearly_inr": 150000,
+      "term_years": 15,
+      "compounding_note": "V1 uses a simplified annual model (PRD §6.4); real scheme compounds monthly on the lowest balance of the month (5th to end). Rate resets quarterly.",
+      "source": "Income Tax Dept circular / PPF rules — VERIFY CURRENT RATE AT BUILD TIME",
+      "last_reviewed": "2026-12-10"
+    },
+    "fd_default": {
+      "compounding": "quarterly",
+      "note": "Most Indian banks compound FDs quarterly (PRD §6.4 #16).",
+      "last_reviewed": "2026-12-10"
+    },
+    "inflation_default_percent": 6,
+    "display": {
+      "money_rounding": "whole rupees",
+      "digit_grouping": "indian"
+    }
+  }
+}

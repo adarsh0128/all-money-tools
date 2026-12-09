@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+# pnpm v10 blocks dependency postinstall scripts by default; allowlist the
+# ones we need.
+onlyBuiltDependencies:
+  - esbuild
+  - simple-git-hooks

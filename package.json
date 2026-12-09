@@ -1,0 +1,24 @@
+{
+  "name": "allmoneytools",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "scripts": {
+    "dev": "pnpm --filter @allmoneytools/web dev",
+    "build": "pnpm -r build",
+    "start": "pnpm --filter @allmoneytools/web start",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "verify": "pnpm typecheck && pnpm lint && pnpm test",
+    "precommit": "pnpm exec lint-staged && pnpm --filter @allmoneytools/engine test",
+    "prepare": "simple-git-hooks"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm run precommit"
+  },
+  "devDependencies": {
+    "lint-staged": "^16.1.0",
+    "prettier": "^3.5.0",
+    "simple-git-hooks": "^2.13.0"
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Builds
+dist/
+build/
+coverage/
+
+# Environment — commit .env.example, never real secrets
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel/
+
+# Type/TS artifacts
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
