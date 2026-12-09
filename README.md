@@ -65,7 +65,7 @@ production.
 
 ## Stage status
 
-- [x] **Stage 1** — scaffolding (this repo)
 - [ ] **Stage 0** — decisions and accounts (owner actions: domain, accounts, open decisions in PRD §15A)
+- [x] **Stage 1** — scaffolding (this repo)
 - [ ] **Stage 2** — design system
 - [ ] **Stage 3** — calculation engine (20 calculators, golden tests)
