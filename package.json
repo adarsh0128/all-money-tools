@@ -6,15 +6,15 @@
     "dev": "pnpm --filter @allmoneytools/web dev",
     "build": "pnpm -r build",
     "start": "pnpm --filter @allmoneytools/web start",
-    "test": "pnpm -r test",
+    "test": "corepack pnpm -r test",
     "lint": "pnpm -r lint",
     "typecheck": "pnpm -r typecheck",
     "verify": "pnpm typecheck && pnpm lint && pnpm test",
-    "precommit": "pnpm exec lint-staged && pnpm --filter @allmoneytools/engine test",
+    "precommit": "corepack pnpm -w exec lint-staged && corepack pnpm -w --filter @allmoneytools/engine test",
     "prepare": "simple-git-hooks"
   },
   "simple-git-hooks": {
-    "pre-commit": "pnpm run precommit"
+    "pre-commit": "corepack pnpm -w run precommit"
   },
   "devDependencies": {
     "lint-staged": "^16.1.0",
