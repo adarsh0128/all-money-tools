@@ -1,4 +1,4 @@
-import { EngineError, invalidValue } from './errors.js';
+import { EngineError, invalidValue } from './errors';
 
 /** A validated number: either a finite value or a structured error. */
 export type ValidatedNumber = { ok: true; value: number } | { ok: false; error: EngineError };

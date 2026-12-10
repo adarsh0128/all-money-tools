@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { calculateSip } from '../sip.js';
+import { calculateSip } from '../sip';
 
 // Golden value: ₹5,000/mo, 12% p.a., 15 years, end of month.
 // FV = 5000 * ((1.01)^180 - 1) / 0.01 = 5000 * 4.995802 / 0.01 ≈ 24,97,901.

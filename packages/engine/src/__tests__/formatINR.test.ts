@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { formatINR } from '../rounding.js';
+import { formatINR } from '../rounding';
 
 test('formats rupees with Indian digit grouping', () => {
   expect(formatINR(1234567)).toBe('₹12,34,567');

@@ -1,6 +1,6 @@
 import Decimal from 'decimal.js';
-import { validateInt, validateNumber } from './validate.js';
-import { roundToWholeRupees } from './rounding.js';
+import { validateInt, validateNumber } from './validate';
+import { roundToWholeRupees } from './rounding';
 
 export interface SipInput {
   monthlyAmount: number;
@@ -39,7 +39,7 @@ export interface SipResult {
  */
 export function calculateSip(
   input: SipInput,
-): SipResult | { ok: false; error: import('./errors.js').EngineError } {
+): SipResult | { ok: false; error: import('./errors').EngineError } {
   const timing = input.timing ?? 'end';
   const amt = validateNumber(input.monthlyAmount, {
     field: 'monthlyAmount',
