@@ -1,9 +1,12 @@
 import Link from 'next/link';
+import { Logo } from '@/components/logo';
 
 export default function HomePage() {
   return (
     <main className="mx-auto max-w-[1200px] px-4 py-16 md:py-24">
-      <p className="text-sm font-medium text-brand">AllMoneyTools</p>
+      <header className="mb-10 flex items-center justify-between">
+        <Logo tagline />
+      </header>
       <h1 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
         Every Financial Calculator. One Platform.
       </h1>
